@@ -1,0 +1,12 @@
+[theme]
+# ── Claude 风格暖色调主题 ──
+primaryColor = "#D97706"
+backgroundColor = "#FAFAF5"
+secondaryBackgroundColor = "#F5F0E8"
+textColor = "#1F1F1A"
+font = "sans serif"
+
+[server]
+headless = true
+port = 8501
+enableXsrfProtection = false

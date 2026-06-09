@@ -1,0 +1,24 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+*.egg
+.DS_Store
+
+# 报告文件（每次生成不同）
+report.html
+report_*.html
+
+# 测试数据
+test_data.csv
+test_data.xlsx
+
+# 历史记录（用户数据）
+hr_app/history/
+
+# Streamlit 运行时
+.streamlit/secrets.toml

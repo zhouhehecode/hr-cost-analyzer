@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "data-analyzer"
+version = "0.1.0"
+description = "CLI tool for quick statistical analysis and visualization of CSV and Excel data"
+requires-python = ">=3.9"
+dependencies = [
+    "click>=8.0",
+    "pandas>=1.3",
+    "numpy>=1.21",
+    "matplotlib>=3.5",
+    "seaborn>=0.11",
+    "openpyxl>=3.0",
+    "Jinja2>=3.0",
+    "scipy>=1.7",
+]
+
+[project.scripts]
+data-analyzer = "data_analyzer.cli:main"
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0", "pytest-cov"]
